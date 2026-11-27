@@ -20,7 +20,7 @@ export const uploadDocument = async (req, res, next) => {
       client,
       amount,
       description,
-      visibility, // ✅ NOUVEAU
+      visibility,
       metadata 
     } = req.body;
 

@@ -13,7 +13,7 @@ import Sidebar from '@/components/layout/sidebar';
 import Card from '@/components/ui/card';
 import Button from '@/components/ui/button';
 import Spinner from '@/components/ui/spinner';
-import DocumentUpload from '@/components/documents/page'; // ✅ FIXED IMPORT
+import DocumentUpload from '@/components/documents/page';
 
 export default function DocumentsPage() {
   const router = useRouter();
@@ -204,7 +204,7 @@ export default function DocumentsPage() {
 
                     <div className="mt-3 flex items-center justify-between border-t pt-3">
                       <div className="text-xs text-gray-400">
-                        {doc.department?.name || 'No department'}
+                        {user?.departmentId === doc.departmentId ? 'Accessible' : 'Restricted'}
                       </div>
                       <div className="flex space-x-2">
                         <button

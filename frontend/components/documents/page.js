@@ -16,7 +16,7 @@ export default function DocumentUpload({ onClose }) {
   const [file, setFile] = useState(null);
   const [formData, setFormData] = useState({
     title: '',
-    departmentId: '',
+    departmentId: localStorage.getItem('user') ? JSON.parse(localStorage.getItem('user')).departmentId : '',
     archiveBoxId: '',
     documentType: 'autre',
     author: '',
@@ -159,7 +159,7 @@ export default function DocumentUpload({ onClose }) {
             </select>
           </div>
 
-          {/* Department */}
+          {/* Department
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-1">
               Department
@@ -177,7 +177,7 @@ export default function DocumentUpload({ onClose }) {
               ))}
             </select>
           </div>
-
+          */}
           {/* Archive Box */}
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-1">
